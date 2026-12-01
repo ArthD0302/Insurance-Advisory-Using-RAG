@@ -1,0 +1,41 @@
+[
+  {
+    "plan_id": "care_supreme",
+    "insurer": "Care Health Insurance",
+    "plan_name": "Care Supreme",
+    "min_entry_age": 18,
+    "max_entry_age": 99,
+    "max_sum_insured_lakhs": 100,
+    "ped_waiting_period_years": 3,
+    "room_rent_capping": "No Sub-limit (Single Private Room & Above)",
+    "copay_percentage": 0,
+    "restoration_benefit": "Unlimited 100% Automatic Recharge",
+    "base_premium_30yo_10lakh": 9200
+  },
+  {
+    "plan_id": "hdfc_optima_secure",
+    "insurer": "HDFC ERGO",
+    "plan_name": "Optima Secure",
+    "min_entry_age": 18,
+    "max_entry_age": 65,
+    "max_sum_insured_lakhs": 200,
+    "ped_waiting_period_years": 3,
+    "room_rent_capping": "No Sub-limit (Any room category)",
+    "copay_percentage": 0,
+    "restoration_benefit": "2X Coverage from Day 1 (Secure Benefit)",
+    "base_premium_30yo_10lakh": 12800
+  },
+  {
+    "plan_id": "star_assure",
+    "insurer": "Star Health",
+    "plan_name": "Star Health Assure",
+    "min_entry_age": 18,
+    "max_entry_age": 75,
+    "max_sum_insured_lakhs": 100,
+    "ped_waiting_period_years": 2,
+    "room_rent_capping": "Up to 1% of Sum Insured per day for Normal, 2% for ICU",
+    "copay_percentage": 10,
+    "restoration_benefit": "100% Recharge once per policy year",
+    "base_premium_30yo_10lakh": 8400
+  }
+]
